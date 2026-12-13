@@ -19,7 +19,6 @@
 | `add-to-org-project.yml` | 이슈·PR을 조직 프로젝트에 추가 | `project-url` (조직 프로젝트 2번) | `ADD_TO_PROJECT_PAT` | `self-hosted, macOS, ARM64` | |
 | `auto-sync-main-develop-branch.yml` | `main` 머지 뒤 `develop`으로 동기화. 충돌이면 PR을 남김 | `main_branch` (main), `develop_branch` (develop) | `GITHUB_TOKEN` | `self-hosted` | 선언한 secret 이름(`GITHUB_TOKEN`)과 본문이 읽는 이름(`GH_TOKEN`)이 다르다. 호출자 1곳은 꺼져 있다 |
 | `backend-deploy.yml` | Gradle 빌드, ECR 푸시, EC2에 SSH로 배포 스크립트 실행 | `deploy-script`, `target-branch` | `REPO_NAME`, `ACCESS_KEY`, `SECRET_KEY`, `INSTANCE_IP`, `INSTANCE_USERNAME`, `INSTANCE_KEY`, `SSH_PORT` | `self-hosted, macOS, ARM64, Primary` | EKS 배포가 아니라 EC2 배포 |
-| `code-review.yml` | Gemini로 PR 리뷰 코멘트 | `pr_number` | `GEMINI_API_KEY` | `self-hosted` | 호출하는 저장소 없음. 정리 후보 |
 
 ## 공용 액션
 
